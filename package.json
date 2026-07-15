@@ -1,0 +1,13 @@
+{
+  "name": "code-connect-workspace",
+  "private": true,
+  "packageManager": "pnpm@11.13.0",
+  "scripts": {
+    "dev:web": "pnpm --dir apps/web dev",
+    "dev:api": "pnpm --dir apps/api run start:dev",
+    "build:web": "pnpm --dir apps/web build",
+    "build:api": "pnpm --dir apps/api build",
+    "start:web": "pnpm --dir apps/web preview",
+    "start:api": "pnpm --dir apps/api start"
+  }
+}
